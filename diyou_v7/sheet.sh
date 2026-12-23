@@ -1,0 +1,1 @@
+rm -f work/s_*.png; i=0; for f in "$@"; do i=$((i+1)); ffmpeg -y -v error -i work/pv/$(printf %03d $f).png -vf "scale=360:640,drawtext=text='$f':x=160:y=612:fontcolor=white:box=1:boxcolor=black" work/s_$(printf %02d $i).png; done; montage work/s_*.png -tile 6x -geometry +3+3 -background gray work/sheet.png

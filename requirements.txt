@@ -1,0 +1,8 @@
+numpy
+pillow
+opencv-python
+mediapipe
+rembg[cpu]
+onnxruntime
+mido
+fonttools

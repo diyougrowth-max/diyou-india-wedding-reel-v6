@@ -1,0 +1,13 @@
+# Public repository: only source code and the README are tracked.
+# Media, footage, brand files, face-tracking data, models and internal notes stay local.
+*
+!*/
+!.gitignore
+!README.md
+!requirements.txt
+!*.py
+!*.sh
+**/work/
+**/out/
+**/audio/
+**/__pycache__/
